@@ -1,14 +1,12 @@
-# Python JSON
+# Python json
 
 ## 启动
 
 ```bash
-python json_demo.py
+python python-json-demo/*.py
 ```
 
-## 方法
+## 教程
 
-- `json.dumps()` - 对象转 JSON
-- `json.loads()` - JSON 转对象
-- `json.dump()` - 写入文件
-- `json.load()` - 读取文件
+Python json 示例。
+
